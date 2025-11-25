@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Market | Políticas e Pesquisa</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <button class="hamburger" aria-label="Abrir menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">LM</div>
+                <span>Lumina Market</span>
+            </a>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar produtos, marcas e mais...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            Lumina Market
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="tendencias.html">Tendências</a>
+            <a href="contato.html">Entrar em contato</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <header class="hero">
+            <h1>Politicas transparentes e busca rápida.</h1>
+            <p>Reunimos as diretrizes essenciais, política de devolução e um painel para pesquisar termos importantes.</p>
+        </header>
+
+        <section class="card" id="politicas">
+            <h2 class="section-title">Políticas da loja</h2>
+            <p>• Pagamentos processados de forma segura e monitorada.<br>
+               • Pedidos confirmados em até 2 horas úteis.<br>
+               • Logística integrada com rastreio em tempo real.<br>
+               • Atendimento dedicado durante todo o ciclo do pedido.</p>
+        </section>
+
+        <section class="card" id="devolucoes">
+            <h2 class="section-title">Devoluções simplificadas</h2>
+            <p>Solicite em até 30 dias corridos. Enviamos etiqueta reversa e liberamos vale-compra ou estorno após análise do produto.</p>
+            <p>Itens personalizados seguem avaliação especial, sempre comunicada no ato da compra.</p>
+        </section>
+
+        <section class="search-panel" id="pesquisa">
+            <h2 class="section-title">Pesquisar</h2>
+            <p>Digite palavras-chave como “envio”, “garantia” ou “parceiros”.</p>
+            <input type="text" placeholder="O que você quer encontrar?">
+            <button class="btn btn-primary">Buscar</button>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-links">
+                <a href="politicas.html" class="active">Políticas da loja</a>
+                <a href="politicas.html#devolucoes">Devoluções</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="politicas.html#pesquisa">Pesquisar</a>
+            </div>
+            <small>Conteúdo revisado trimestralmente para manter clareza e transparência.</small>
+        </footer>
+    </main>
+
+    <script>
+        function toggleMenu() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('overlay');
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
+

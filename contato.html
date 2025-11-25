@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Market | Entrar em contato</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <button class="hamburger" aria-label="Abrir menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">LM</div>
+                <span>Lumina Market</span>
+            </a>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar produtos, marcas e mais...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            Lumina Market
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="tendencias.html">Tendências</a>
+            <a href="contato.html" class="active">Entrar em contato</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <header class="hero">
+            <h1>Fale com a gente.</h1>
+            <p>Respondemos em até 1 dia útil e priorizamos pedidos de catálogo, revenda e colaborações.</p>
+        </header>
+
+        <section class="contact-card">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="contato@exemplo.com">
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" rows="5" placeholder="Conte como podemos ajudar"></textarea>
+
+            <button class="btn btn-primary">Enviar mensagem</button>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-links">
+                <a href="politicas.html">Políticas da loja</a>
+                <a href="politicas.html#devolucoes">Devoluções</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="politicas.html#pesquisa">Pesquisar</a>
+            </div>
+            <small>Whatsapp comercial: (11) 90000-0000 • atendimento@lumina.com</small>
+        </footer>
+    </main>
+
+    <script>
+        function toggleMenu() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('overlay');
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
+

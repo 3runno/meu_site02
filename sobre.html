@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Market | Sobre nós</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <button class="hamburger" aria-label="Abrir menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">LM</div>
+                <span>Lumina Market</span>
+            </a>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar produtos, marcas e mais...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            Lumina Market
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="tendencias.html">Tendências</a>
+            <a href="contato.html">Entrar em contato</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <header class="hero">
+            <h1>Sobre a Lumina Market.</h1>
+            <p>Curadoria minimalista, operações enxutas e logística inteligente inspirada na experiência Mercado Livre.</p>
+        </header>
+
+        <section class="products-grid">
+            <article class="card">
+                <span class="badge">Propósito</span>
+                <h3>Design + Eficiência</h3>
+                <p>Mostramos apenas o essencial. Cada bloco comunica valor e reduz atrito em qualquer dispositivo.</p>
+            </article>
+            <article class="card">
+                <span class="badge">Time</span>
+                <h3>Especialistas em CX</h3>
+                <p>Equipe dedicada a UX, conteúdo e supply para garantir entregas rápidas e experiência de qualidade.</p>
+            </article>
+            <article class="card">
+                <span class="badge">Rede</span>
+                <h3>Parceiros conectados</h3>
+                <p>Logística integrada e centros parceiros em 4 capitais para entregas rápidas.</p>
+            </article>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-links">
+                <a href="politicas.html">Políticas da loja</a>
+                <a href="politicas.html#devolucoes">Devoluções</a>
+                <a href="sobre.html" class="active">Sobre nós</a>
+                <a href="politicas.html#pesquisa">Pesquisar</a>
+            </div>
+            <small>Saiba mais sobre nossa jornada e manifeste interesse em collabs.</small>
+        </footer>
+    </main>
+
+    <script>
+        function toggleMenu() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('overlay');
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
+

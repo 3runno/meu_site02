@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Market | Início</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <button class="hamburger" aria-label="Abrir menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">LM</div>
+                <span>Lumina Market</span>
+            </a>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar produtos, marcas e mais...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            Lumina Market
+        </div>
+        <nav>
+            <a href="index.html" class="active">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="tendencias.html">Tendências</a>
+            <a href="contato.html">Entrar em contato</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <section class="hero">
+            <h1>Bem-vindo à Lumina Market</h1>
+            <p>Encontre os melhores produtos com os melhores preços. Frete grátis em compras acima de R$ 99.</p>
+            <div class="cta-group">
+                <a href="catalogo.html" class="btn btn-primary">Ver catálogo</a>
+                <a href="tendencias.html" class="btn btn-secondary">Produtos em alta</a>
+            </div>
+        </section>
+
+        <section class="products-grid">
+            <article class="product-card">
+                <div class="product-image">Imagem do Produto</div>
+                <div class="product-info">
+                    <span class="badge">Novidade</span>
+                    <h3 class="product-title">Kit Smart Home Completo</h3>
+                    <div class="product-price">R$ 1.299</div>
+                    <div class="product-installments">em até 12x sem juros</div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-image">Imagem do Produto</div>
+                <div class="product-info">
+                    <span class="badge">Mais Vendido</span>
+                    <h3 class="product-title">Mochila AirFlow Premium</h3>
+                    <div class="product-price">R$ 389</div>
+                    <div class="product-installments">em até 6x sem juros</div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-image">Imagem do Produto</div>
+                <div class="product-info">
+                    <span class="badge">Oferta</span>
+                    <h3 class="product-title">Headphone NeoWave Pro</h3>
+                    <div class="product-price">R$ 749</div>
+                    <div class="product-installments">em até 10x sem juros</div>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="product-image">Imagem do Produto</div>
+                <div class="product-info">
+                    <h3 class="product-title">Cafeteira Pulse Express</h3>
+                    <div class="product-price">R$ 529</div>
+                    <div class="product-installments">em até 8x sem juros</div>
+                </div>
+            </article>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-links">
+                <a href="politicas.html">Políticas da loja</a>
+                <a href="politicas.html#devolucoes">Devoluções</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="politicas.html#pesquisa">Pesquisar</a>
+            </div>
+            <small>© 2025 Lumina Market. Inspirada no tema Debut.</small>
+        </footer>
+    </main>
+
+    <script>
+        function toggleMenu() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('overlay');
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
+

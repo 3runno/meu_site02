@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Market | Tendências</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <button class="hamburger" aria-label="Abrir menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">LM</div>
+                <span>Lumina Market</span>
+            </a>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar produtos, marcas e mais...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            Lumina Market
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="tendencias.html" class="active">Tendências</a>
+            <a href="contato.html">Entrar em contato</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <header class="hero">
+            <h1>Tendências: mais vendidos da semana.</h1>
+            <p>Seção dedicada às linhas com maior procura. Atualizada com base em pedidos e engajamento.</p>
+        </header>
+
+        <section class="list">
+            <div class="list-item">
+                <div>
+                    <strong>KIT SMART HOME</strong>
+                    <p>Integração com Alexa e Google, instalação guiada.</p>
+                </div>
+                <span>Top #1</span>
+            </div>
+            <div class="list-item">
+                <div>
+                    <strong>SNEAKER LITE RUN</strong>
+                    <p>Mesh respirável, amortecimento responsivo e design monocromático.</p>
+                </div>
+                <span>Top #2</span>
+            </div>
+            <div class="list-item">
+                <div>
+                    <strong>BOLSA MOD STRUCT</strong>
+                    <p>Couro vegano, divisórias inteligentes e acabamento fosco.</p>
+                </div>
+                <span>Top #3</span>
+            </div>
+            <div class="list-item">
+                <div>
+                    <strong>SMARTWATCH PULSE</strong>
+                    <p>Monitoramento 24/7, tela AMOLED e pulseira dupla.</p>
+                </div>
+                <span>Top #4</span>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-links">
+                <a href="politicas.html">Políticas da loja</a>
+                <a href="politicas.html#devolucoes">Devoluções</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="politicas.html#pesquisa">Pesquisar</a>
+            </div>
+            <small>Dados atualizados automaticamente a cada ciclo de vendas.</small>
+        </footer>
+    </main>
+
+    <script>
+        function toggleMenu() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('overlay');
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
+
